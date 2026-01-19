@@ -14,7 +14,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 import java.util.concurrent.ThreadLocalRandom;
 
-// localhost:8081/api/check/v1/checkDocument
+// с
 // НУЖНО НАПИСАТЬ dockerfile и DockerCompose ДЛЯ ЭТОГО МОКА
 
 @RestController
